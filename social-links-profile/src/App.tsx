@@ -1,10 +1,18 @@
 import { useState } from 'react'
+import ProfileCard from './components/ProfileCard'
+import Option from './components/Option'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <h1 className='text-red-500 text-3xl font-bold underline'>wenas</h1>
+    <main className="min-h-dvh w-full grid grid-cols-1 place-content-center gap-5 px-5 py-7 bg-grey-800 text-white">
+      <ProfileCard />
+      <Option name='GitHub'/>
+      <Option name='Frontend Mentor'/>
+      <Option name='LinkedIn'/>
+      <Option name='Instagram'/>
+
+    </main>
   )
 }
 
