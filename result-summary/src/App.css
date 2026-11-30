@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-red-light: hsl(0, 100%, 67%);
+  --color-yellow-orangey: hsl(39, 100%, 56%);
+  --color-green-teal: hsl(166, 100%, 37%);
+  --color-blue-cobalt: hsl(234, 85%, 45%);
+  --color-gray-blue: hsl(224,30%,27%);
+
+  --color-blue-slate:  hsl(252, 100%, 67%);
+  --color-blue-royal:  hsl(241, 81%, 54%);
+
+  --color-blue-violet: hsla(256, 72%, 46%, 1);
+  --color-blue-persian: hsla(241, 72%, 46%, 0);
+}
